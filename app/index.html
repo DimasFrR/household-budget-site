@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKeluarga — Anggaran Rumah Tangga Keluarga Mahesa</title>
+<meta name="description" content="DompetKeluarga: anggaran rumah tangga Keluarga Mahesa — catat pemasukan dan pengeluaran, atur anggaran tiap kategori, pantau tabungan, dan ingat tagihan. Semua tersimpan di peramban Anda.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314532d'/%3E%3Ctext x='32' y='43' font-size='28' font-family='sans-serif' font-weight='bold' fill='%23f59e0b' text-anchor='middle'%3EDK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">DK</span>
+    <span class="brand-text"><strong>DompetKeluarga</strong><small>Anggaran rumah tangga</small></span>
+  </a>
+  <nav class="site-nav" aria-label="Navigasi utama">
+    <a href="#/" data-nav="dashboard">Beranda</a>
+    <a href="#/transaksi" data-nav="transaksi">Transaksi</a>
+    <a href="#/anggaran" data-nav="anggaran">Anggaran</a>
+    <a href="#/tabungan" data-nav="tabungan">Tabungan</a>
+    <a href="#/laporan" data-nav="laporan">Laporan</a>
+    <a href="#/tagihan" data-nav="tagihan">Tagihan</a>
+  </nav>
+</header>
+<main id="page" class="page"></main>
+<footer class="site-footer">
+  <p><strong>DompetKeluarga</strong> — contoh anggaran Keluarga Mahesa, Tasikmalaya, November 2026.
+  Semua angka tersimpan di peramban Anda sendiri (localStorage) dan tidak dikirim ke mana pun;
+  situs ini berjalan tanpa jaringan.</p>
+  <p><button id="reset-data" class="btn small" type="button">Muat ulang data contoh</button>
+  <span class="muted">Mengembalikan semua angka ke contoh awal November 2026.</span></p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
